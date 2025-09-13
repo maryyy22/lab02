@@ -60,14 +60,32 @@
   
   .testimonial {
     margin-bottom: 20px;
+    text-align: center;
+  }
+
+  .testimonials h2 {
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+
+  .testimonial {
+    margin-bottom: 20px;
+    text-align: center;
   }
   
   .testimonial p {
+    font-size: 18px;
     font-style: italic;
+    color: #333;
+    margin-bottom: 8px;
   }
   
   .testimonial .author {
+    font-size: 16px;
     font-weight: bold;
+    color: #555;
   }
   
   .contact form {
